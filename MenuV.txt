@@ -1,0 +1,292 @@
+MichiganKnight
+
+Player  Related Options         -->
+Vehicle Related Options         -->
+World   Related Options         -->
+Misc Settings                   -->
+About MenuV                     -->
+
+Player Related Options
+    Player Options              -->
+    Player Appearance           -->
+    MP Ped Customization        -->
+    Weapon Options              -->
+    Weapon Loadouts             -->
+
+    Player Options
+        Godmode                 (Checkbox)
+        Invisible               (Checkbox)
+        Unlimited Stamina       (Checkbox)
+        Fast Run                (Checkbox)
+        Fast Swim               (Checkbox)
+        Super Jump              (Checkbox)
+        No Ragdoll              (Checkbox)
+        Never Wanted            (Checkbox)
+
+        Set Wanted Level        (List)
+        Clear Blood
+        Set Blood Level         (List)
+
+        Everyone Ignore Player  (Checkbox)
+        Stay In Vehicle         (Checkbox)
+        
+        Heal Player
+
+        Set Armor Type          (List)
+        Clean Player Clothes
+        Dry Player Clothes
+        Wet Player Clothes
+        Commit Suicide          (Red)
+        
+        Vehicle Auto Pilot      -->
+
+        Freeze Player           (Checkbox)
+        
+        Ped Scenarios           (List)
+        Force Stop Scenario     
+
+    Player Appearance
+        Ped Customization       -->
+        Ped Collections         -->
+
+        Save Ped
+
+        Saved Peds              -->
+        Spawn Peds              -->
+
+        Walking Style           (List)
+        Illuminated Clothing Style
+
+        Ped Customization
+            Head
+            Mask / Facial Hair
+            Hair Style / Color
+            Hands / Upper Body
+            Legs / Pants
+            Bags / Parachutes
+            Shoes
+            Neck / Scarfs
+            Shirt / Accessory
+            Body Armor / Accessory 2
+            Badges / Logos
+            Shirt Overlay / Jackets
+            Hats / Helmets
+            Glasses
+            MiscWatches
+            Bracelets
+
+        Spawn Ped
+            Spawn By Name
+            Main Peds       -->
+            Animals         -->
+            Male Peds       -->
+            Female Peds     -->
+            Other Peds      -->
+
+    Weapon Options
+        Get All Weapons
+        Remove All Weapons
+
+        Unlimited Ammo          (Checkbox)
+        No Reload               (Checkbox)
+
+        Set Ammo Count
+        Refill All Ammo
+        Spawn Weapon By Name
+
+        Addon Weapons           -->
+        Parachute Options       -->
+        
+        WEAPON CATEGORIES
+
+        Handguns                -->
+        Assault Rifles          -->
+        Shotguns                -->
+        Sub/Light Machines Guns -->
+        Throwables              -->
+        Melee                   -->
+        Heavy Weapons           -->
+        Sniper Rifles           -->
+
+    Weapon Loadouts
+        Save Loadout
+        
+        Manage Loadouts         -->
+
+Vehicle Related Options
+    Vehicle Options             -->
+    Vehicle Spawner             -->
+    Saved Vehicles              -->
+    Personal Vehicle            -->
+
+    Vehicle Options
+        Vehicle God Mode        (Checkbox)
+
+        God Mode Options        -->
+
+        Repair Vehicle
+        Keep Vehicle Clean      (Checkbox)
+
+        Set Dirt Level          (List)
+
+        Mod Menu                -->
+        Vehicle Colors          -->
+        Vehicle Neon Kits       -->
+        Vehicle Liveries        -->
+        Vehicle Extras          -->
+
+        Toggle Engine On / Off
+        Set License Plate Text
+        License Plate Type      (List)
+
+        Vehicle Doors           -->
+        Vehicle Windows         -->
+
+        Bike Seatbelt           (Checkbox)
+
+        Speed Limiter           (List?)
+
+        Enable Torque Multiplier (Checkbox)
+        Set Engine Torque Multiplier  (List)
+        Enable Power Multiplier  (Checkbox)
+        Set Engine Power Multiplier   (List)
+
+        Disable Plane Turbulence    (Checkbox)
+        Disable Helicopter Turbulence (Checkbox)
+        Anchor Boat             (Checkbox)
+
+        Flip Vehicle
+        Toggle Vehicle Alarm
+        Cycle Through Vehicle Seats
+
+        Vehicle Lights          (List)
+        Fix / Destroy Tires     (List)
+        Destroy Engine
+
+        Freeze Vehicle          (Checkbox)
+        Toggle Vehicle Visibility
+        Engine Always On        (Checkbox)
+        Infinite Fuel           (Checkbox)
+        Show Vehicle Health     (Checkbox)
+        Default Radio Station   (List)
+        Disable Siren           (Checkbox)
+        No Bike Helmets         (Checkbox)
+        Flash Highbeams on Honk (Checkbox)
+
+        Delete Vehicle          (Red) -->
+
+    Vehicle Spawner
+        Spawn Vehicle By Name
+
+        Spawn Inside Vehicle     (Checkbox)
+        Replace Previous Vehicle (Checkbox)
+
+        Addon Vehicles          -->
+        Compacts                -->
+        Sedans                  -->
+        SUVs                    -->
+        Coupes                  -->
+        Muscle                  -->
+        Sports Classics         -->
+        Sports                  -->
+        Super                   -->
+        Motorcycles             -->
+        Off-Road                -->
+        Industrial              -->
+        Utility                 -->
+        Vans                    -->
+        Cycles                  -->
+        Boats                   -->
+        Helicopters             -->
+        Planes                  -->
+        Service                 -->
+        Emergency               -->
+        Military                -->
+        Commercial              -->
+        Trains                  -->
+        Open Wheel              -->
+
+    Personal Vehicle
+        Set Vehicle             (Current Vehicle: None)
+        Toggle Engine
+        Set Vehicle Lights      (List)
+        Vehicle Stance          (List)
+
+        Kick Passengers
+        Lock Vehicle Doors
+        Unlock Vehicle Doors
+
+        Vehicle Doors           -->
+
+        Sound Horn
+        Toggle Alarm Sound
+        Add Blip for Personal Vehicle   (Checkbox)
+        Exclusive Driver                (Checkbox)
+
+
+World Related Options
+    Time Options                -->
+    Weather Options             -->
+
+    Time Options
+        Freeze / Unfreeze Time
+        Early Morning           (06:00)
+        Morning                 (09:00)
+        Noon                    (12:00)
+        Early Afternoon         (15:00)
+        Afternoon               (18:00)
+        Evening                 (21:00)
+        Midnight                (00:00)
+        Night                   (03:00)
+
+        Set Custom Hour
+        Set Custom Minute
+
+    Weather Options
+        Toggle Dynamic Weather  (Checkbox)
+        Toggle Blackout         (Checkbox)
+        Toggle Vehicle Lights Blackout  (Checkbox)
+        Enable Snow Effects     (Checkbox)
+
+        Extra Sunny
+        Clear
+        Neutral
+        Smog
+        Foggy
+        Cloudy
+        Overcast
+        Clearing
+        Rainy
+        Thunder
+        Blizzard
+        Snow
+        Light Snow
+        X-MAS Snow
+        Halloween
+
+        Randomize Clouds
+        Remove All Clouds
+
+Misc Settings
+    Teleport Options            -->
+    Developer Tools             -->
+
+    Right Align Menu            (Checkbox)
+    Disable Controller Support  (Checkbox)
+    Show Speed KM/Hair          (Checkbox)
+    Show Speed MPH              (Checkbox)
+
+    Keybind Settings            -->
+    Connection Settings         -->
+
+    Show Time On Screen         (Checkbox)
+    Toggle Night Vision         (Checkbox)
+    Toggle Thermal Vision       (Checkbox)
+    Location Blips              (Checkbox)
+    Respawn As Default MP Character (Checkbox)
+    Restore Player Appearance   (Checkbox)
+    Restore Player Weapons      (Checkbox)
+    Hide Radar                  (Checkbox)
+    Hide Hud                    (Checkbox)
+    
+    Save Personal Settings
