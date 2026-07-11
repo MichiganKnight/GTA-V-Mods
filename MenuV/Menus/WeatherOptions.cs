@@ -1,6 +1,6 @@
-﻿using System;
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using GTA;
+using GTA.Native;
 using LemonUI.Menus;
 
 namespace MenuV.Menus
@@ -8,15 +8,18 @@ namespace MenuV.Menus
     public class WeatherOptions
     {
         private NativeMenu _menu;
-        
+
         public bool BlackoutEnabled { get; private set; }
+        public bool SnowEnabled { get; private set; }
 
         private void CreateMenu()
         {
             _menu = new NativeMenu(Game.Player.Name, "Weather Options");
             MenuManager.Register(_menu);
-            
+
             NativeCheckboxItem blackout = new NativeCheckboxItem("Blackout", "Enable or Disable Blackout", BlackoutEnabled);
+            NativeCheckboxItem snowEnabled = new NativeCheckboxItem("Snow Enabled", "Enable or Disable Snow", SnowEnabled);
+
             NativeItem extraSunny = new NativeItem("Extra Sunny", "Set the Weather to ~y~Extra Sunny~s~!")
             {
                 Tag = "EXTRASUNNY"
@@ -77,13 +80,13 @@ namespace MenuV.Menus
             {
                 Tag = "HALLOWEEN"
             };
-            
+
             Dictionary<NativeItem, Weather> keyValuePairs = new Dictionary<NativeItem, Weather>
             {
                 { extraSunny, Weather.ExtraSunny },
                 { clear, Weather.Clear },
                 { neutral, Weather.Neutral },
-                { smog, Weather.Smog},
+                { smog, Weather.Smog },
                 { foggy, Weather.Foggy },
                 { clouds, Weather.Clouds },
                 { overcast, Weather.Overcast },
@@ -92,19 +95,42 @@ namespace MenuV.Menus
                 { thunder, Weather.ThunderStorm },
                 { blizzard, Weather.Blizzard },
                 { snow, Weather.Snowing },
-                {snowlight, Weather.Snowlight },
+                { snowlight, Weather.Snowlight },
                 { xmas, Weather.Christmas },
                 { halloween, Weather.Halloween }
             };
-            
+
             _menu.Add(blackout);
+            _menu.Add(snowEnabled);
             _menu.Add(extraSunny);
             _menu.Add(clear);
-            
+            _menu.Add(neutral);
+            _menu.Add(smog);
+            _menu.Add(foggy);
+            _menu.Add(clouds);
+            _menu.Add(overcast);
+            _menu.Add(clearing);
+            _menu.Add(rain);
+            _menu.Add(thunder);
+            _menu.Add(blizzard);
+            _menu.Add(snow);
+            _menu.Add(snowlight);
+            _menu.Add(xmas);
+            _menu.Add(halloween);
+
             blackout.CheckboxChanged += (s, e) =>
             {
                 Notify.Custom($"Blackout Mode is Now {(blackout.Checked ? "~g~Enabled" : "~r~Disabled")}~s~.");
                 World.Blackout = blackout.Checked;
+            };
+
+            snowEnabled.CheckboxChanged += (s, e) =>
+            {
+                Function.Call(Hash.USE_SNOW_FOOT_VFX_WHEN_UNSHELTERED, SnowEnabled);
+                Function.Call(Hash.USE_SNOW_WHEEL_VFX_WHEN_UNSHELTERED, SnowEnabled);
+                Function.Call(Hash.SET_SNOW, 2f);
+
+                World.Weather = SnowEnabled ? Weather.Christmas : Weather.Clear;
             };
 
             _menu.ItemActivated += (s, e) =>
@@ -123,6 +149,7 @@ namespace MenuV.Menus
             {
                 CreateMenu();
             }
+
             return _menu;
         }
     }

@@ -11,7 +11,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6bf0b916-1db1-4fe6-bc24-494f953c08f8" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/MenuV/MainMenu.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MenuV/MainMenu.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MenuV/MenuV.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/MenuV/MenuV.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MenuV/Menus/About.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MenuV/Menus/About.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/MenuV/Menus/WeatherOptions.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MenuV/Menus/WeatherOptions.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MenuV/Notification.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MenuV/Notification.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MenuV/UserDefaults.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MenuV/UserDefaults.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -26,10 +31,13 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/MenuV/CommonFunctions.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/MenuV/Data/Methods.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MenuV/MenuManager.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MenuV/Menus/About.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MenuV/Menus/MiscSettings.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MenuV/Menus/TimeOptions.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/MenuV/Menus/VehicleOptions.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MenuV/Menus/WeatherOptions.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MenuV/UserDefaults.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
@@ -83,7 +91,7 @@
       <workItem from="1783223461656" duration="220000" />
       <workItem from="1783661443151" duration="1715000" />
       <workItem from="1783743108703" duration="4656000" />
-      <workItem from="1783747809666" duration="1323000" />
+      <workItem from="1783747809666" duration="4442000" />
     </task>
     <servers />
   </component>

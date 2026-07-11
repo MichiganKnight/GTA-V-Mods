@@ -46,11 +46,14 @@
         <Reference Include="System.Xml"/>
     </ItemGroup>
     <ItemGroup>
+        <Compile Include="CommonFunctions.cs" />
+        <Compile Include="Data\Methods.cs" />
         <Compile Include="MainMenu.cs" />
         <Compile Include="MenuManager.cs" />
         <Compile Include="Menus\About.cs" />
         <Compile Include="Menus\MiscSettings.cs" />
         <Compile Include="Menus\TimeOptions.cs" />
+        <Compile Include="Menus\VehicleOptions.cs" />
         <Compile Include="Menus\WeatherOptions.cs" />
         <Compile Include="Notification.cs" />
         <Compile Include="Properties\AssemblyInfo.cs"/>

@@ -249,12 +249,12 @@ namespace MenuV
     {
         public enum Label
         {
-            EXIT_INTERIOR_HELP_MESSAGE
+            ExitInteriorHelpMessage
         }
 
-        private static Dictionary<Label, KeyValuePair<string, string>> labels = new Dictionary<Label, KeyValuePair<string, string>>()
+        private static Dictionary<Label, KeyValuePair<string, string>> _labels = new Dictionary<Label, KeyValuePair<string, string>>()
         {
-            [Label.EXIT_INTERIOR_HELP_MESSAGE] = new KeyValuePair<string, string>("EXIT_INTERIOR_HELP_MESSAGE", "Press ~INPUT_CONTEXT~ to exit the building.")
+            [Label.ExitInteriorHelpMessage] = new KeyValuePair<string, string>("EXIT_INTERIOR_HELP_MESSAGE", "Press ~INPUT_CONTEXT~ to exit the building.")
         };
 
         public static void Custom(string message) => Custom(message, 6000, true);
@@ -270,7 +270,7 @@ namespace MenuV
 
         public static void CustomLooped(Label label)
         {
-            Screen.ShowHelpTextThisFrame(labels[label].Key);
+            Screen.ShowHelpTextThisFrame(_labels[label].Key);
         }
     }
 }

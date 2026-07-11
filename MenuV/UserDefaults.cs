@@ -6,6 +6,16 @@ namespace MenuV
     {
         private new static readonly ScriptSettings Settings = ScriptSettings.Load(@"scripts/UserDefaults.ini");
 
+        #region Vehicle Options
+
+        public static bool VehicleGodMode
+        {
+            get => GetBool("VehicleOptions", "VehicleGodMode", false);
+            set => SetBool("VehicleOptions", "VehicleGodMode", value);
+        }
+        
+        #endregion
+        
         public static bool RightAlignMenu
         {
             get => GetBool("MiscSettings", "RightAlignMenu", false);

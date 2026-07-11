@@ -12,28 +12,30 @@ namespace MenuV
     public class MainMenu : Script
     {
         private static readonly ObjectPool MenuController = new ObjectPool();
-
+        
         private static NativeMenu Menu { get; set; }
+        
         private static NativeMenu PlayerSubmenu { get; set; }
         private static NativeMenu VehicleSubmenu { get; set; }
         private static NativeMenu WorldSubmenu { get; set; }
         
-        public static WeatherOptions WeatherOptionsMenu { get; private set; }
-        public static TimeOptions TimeOptionsMenu { get; private set; }
-
+        private static VehicleOptions VehicleOptionsMenu { get; set; }
+        
+        private static WeatherOptions WeatherOptionsMenu { get; set; }
+        private static TimeOptions TimeOptionsMenu { get; set; }
+        
         private static MiscSettings MiscSettingsMenu { get; set; }
         
         private static About AboutMenu { get; set; }
-
+        
         public static string Version { get; private set; } = "0.1";
 
         public MainMenu()
         {
             Game.DisableControlThisFrame(Control.InteractionMenu);
             Game.DisableControlThisFrame(Control.EnterCheatCode);
-
-            Menu = new NativeMenu(Game.Player.Name, "Main Menu");
             
+            Menu = new NativeMenu(Game.Player.Name, "Main Menu");
             MenuManager.Register(Menu);
             
             PlayerSubmenu = new NativeMenu("Player", "Player Related Options");
@@ -48,22 +50,21 @@ namespace MenuV
             MenuController.Add(PlayerSubmenu);
             MenuController.Add(VehicleSubmenu);
             MenuController.Add(WorldSubmenu);
-
+            
             Menu.AddSubMenu(PlayerSubmenu, "→→→");
             Menu.AddSubMenu(VehicleSubmenu, "→→→");
             Menu.AddSubMenu(WorldSubmenu, "→→→");
-
+            
             CreateSubmenus();
-
+            
             Tick += MainMenu_Tick;
             KeyDown += MainMenu_KeyDown;
             Aborted += MainMenu_Aborted;
         }
-        
+
         private static void MainMenu_Tick(object sender, EventArgs e)
         {
             MenuController.Process();
-            
             TimeOptionsMenu.ProcessTimeLogic();
         }
 
@@ -88,6 +89,10 @@ namespace MenuV
 
         private static void CreateSubmenus()
         {
+            VehicleOptionsMenu = new VehicleOptions();
+            NativeMenu vehicleOptionsMenu = VehicleOptionsMenu.GetMenu(MenuController);
+            AddMenu(VehicleSubmenu, vehicleOptionsMenu);
+            
             MiscSettingsMenu = new MiscSettings();
             NativeMenu miscSettingsMenu = MiscSettingsMenu.GetMenu();
             AddMenu(Menu, miscSettingsMenu);
@@ -95,7 +100,7 @@ namespace MenuV
             WeatherOptionsMenu = new WeatherOptions();
             NativeMenu weatherOptionsMenu = WeatherOptionsMenu.GetMenu();
             AddMenu(WorldSubmenu, weatherOptionsMenu);
-
+            
             TimeOptionsMenu = new TimeOptions();
             NativeMenu timeOptionsMenu = TimeOptionsMenu.GetMenu();
             AddMenu(WorldSubmenu, timeOptionsMenu);

@@ -4,13 +4,12 @@ namespace MenuV.Menus
 {
     public class About
     {
-        private NativeMenu menu;
+        private NativeMenu _menu;
 
         private void CreateMenu()
         {
-            menu = new NativeMenu("MenuV", "About MenuV", "Information About MenuV");
-            
-            MenuManager.Register(menu);
+            _menu = new NativeMenu("MenuV", "About MenuV", "Information About MenuV");
+            MenuManager.Register(_menu);
             
             NativeItem version = new NativeItem("MenuV Version", $"MenuV ~b~~h~v{MainMenu.Version}~h~~s~")
             {
@@ -19,18 +18,18 @@ namespace MenuV.Menus
             
             NativeItem credits = new NativeItem("About MenuV / Credits", "MenuV Created by ~b~MichiganKnight~s~");
             
-            menu.Add(version);
-            menu.Add(credits);
+            _menu.Add(version);
+            _menu.Add(credits);
         }
 
         public NativeMenu GetMenu()
         {
-            if (menu == null)
+            if (_menu == null)
             {
                 CreateMenu();
             }
             
-            return menu;
+            return _menu;
         }
     }
 }
