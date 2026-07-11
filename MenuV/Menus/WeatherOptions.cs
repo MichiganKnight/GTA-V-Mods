@@ -11,25 +11,6 @@ namespace MenuV.Menus
         
         public bool BlackoutEnabled { get; private set; }
 
-        public static readonly List<string> weatherTypes = new List<string>()
-        {
-            "EXTRASUNNY",
-            "CLEAR",
-            "NEUTRAL",
-            "SMOG",
-            "FOGGY",
-            "CLOUDS",
-            "OVERCAST",
-            "CLEARING",
-            "RAIN",
-            "THUNDER",
-            "BLIZZARD",
-            "SNOW",
-            "SNOWLIGHT",
-            "XMAS",
-            "HALLOWEEN"
-        };
-
         private void CreateMenu()
         {
             _menu = new NativeMenu(Game.Player.Name, "Weather Options");
@@ -44,12 +25,64 @@ namespace MenuV.Menus
             {
                 Tag = "CLEAR"
             };
+            NativeItem neutral = new NativeItem("Neutral", "Set the Weather to ~y~Neutral~s~!")
+            {
+                Tag = "NEUTRAL"
+            };
+            NativeItem smog = new NativeItem("Smog", "Set the Weather to ~y~Smog~s~!")
+            {
+                Tag = "SMOG"
+            };
+            NativeItem foggy = new NativeItem("Foggy", "Set the Weather to ~y~Foggy~s~!")
+            {
+                Tag = "FOGGY"
+            };
+            NativeItem clouds = new NativeItem("Clouds", "Set the Weather to ~y~Clouds~s~!")
+            {
+                Tag = "CLOUDS"
+            };
+            NativeItem overcast = new NativeItem("Overcast", "Set the Weather to ~y~Overcast~s~!")
+            {
+                Tag = "OVERCAST"
+            };
+            NativeItem clearing = new NativeItem("Clearing", "Set the Weather to ~y~Clearing~s~!")
+            {
+                Tag = "CLEARING"
+            };
+            NativeItem rain = new NativeItem("Rain", "Set the Weather to ~y~Rain~s~!")
+            {
+                Tag = "RAIN"
+            };
+            NativeItem thunder = new NativeItem("Thunder", "Set the Weather to ~y~Thunder~s~!")
+            {
+                Tag = "THUNDER"
+            };
+            NativeItem blizzard = new NativeItem("Blizzard", "Set the Weather to ~y~Blizzard~s~!")
+            {
+                Tag = "BLIZZARD"
+            };
+            NativeItem snow = new NativeItem("Snow", "Set the Weather to ~y~Snow~s~!")
+            {
+                Tag = "SNOW"
+            };
+            NativeItem snowlight = new NativeItem("Snowlight", "Set the Weather to ~y~Snowlight~s~!")
+            {
+                Tag = "SNOWLIGHT"
+            };
+            NativeItem xmas = new NativeItem("Christmas", "Set the Weather to ~y~Christmas~s~!")
+            {
+                Tag = "XMAS"
+            };
+            NativeItem halloween = new NativeItem("Halloween", "Set the Weather to ~y~Halloween~s~!")
+            {
+                Tag = "HALLOWEEN"
+            };
             
             Dictionary<NativeItem, Weather> keyValuePairs = new Dictionary<NativeItem, Weather>
             {
                 { extraSunny, Weather.ExtraSunny },
                 { clear, Weather.Clear },
-                /*{ neutral, Weather.Neutral },
+                { neutral, Weather.Neutral },
                 { smog, Weather.Smog},
                 { foggy, Weather.Foggy },
                 { clouds, Weather.Clouds },
@@ -61,7 +94,7 @@ namespace MenuV.Menus
                 { snow, Weather.Snowing },
                 {snowlight, Weather.Snowlight },
                 { xmas, Weather.Christmas },
-                { halloween, Weather.Halloween }*/
+                { halloween, Weather.Halloween }
             };
             
             _menu.Add(blackout);
@@ -76,7 +109,7 @@ namespace MenuV.Menus
 
             _menu.ItemActivated += (s, e) =>
             {
-                if (_menu.SelectedItem.Tag is string weatherType)
+                if (_menu.SelectedItem.Tag is string)
                 {
                     Notify.Custom($"Weather Set To: ~y~{_menu.SelectedItem.Title}~s~");
                     World.Weather = keyValuePairs[_menu.SelectedItem];

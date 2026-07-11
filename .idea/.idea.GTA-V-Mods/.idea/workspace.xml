@@ -11,8 +11,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6bf0b916-1db1-4fe6-bc24-494f953c08f8" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/GTA-V-Mods.sln" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MenuV/Menus/WeatherOptions.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MenuV/Menus/WeatherOptions.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -84,7 +83,7 @@
       <workItem from="1783223461656" duration="220000" />
       <workItem from="1783661443151" duration="1715000" />
       <workItem from="1783743108703" duration="4656000" />
-      <workItem from="1783747809666" duration="1009000" />
+      <workItem from="1783747809666" duration="1323000" />
     </task>
     <servers />
   </component>
